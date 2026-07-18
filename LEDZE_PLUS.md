@@ -2,8 +2,6 @@
 
 **A comprehensive, executive-ready technical specification** outlining the end-to-end workflows, business rules, automation capabilities, and integration readiness of the **LEDZE Plus ERP ecosystem** — designed to support digital transformation for enterprise-scale operations.
 
-> **Developed by:** NavaNala Technologies Private Limited
-
 ---
 
 ## 🚀 Key Highlights
@@ -453,4 +451,4 @@ Every business transaction — whether a purchase, a sale, a payroll run, or a g
 
 ---
 
-*This document was generated from the LEDZE Plus Model Requirements and Workflow specification for use as project documentation.*
+
